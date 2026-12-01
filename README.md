@@ -8,7 +8,7 @@ If you just want to print the parts, jump to [3d-printed-parts](3d-printed-parts
 
 ## The car
 
-The CAD was rebuilt in November 2026 from a full teardown of a production car. Each part is drawn from its source: the production print files for the printed parts, the makers' models and datasheets for the bought parts, and caliper readings and photos of the real car for the rest. Every picture here is rendered from the files in this repository.
+The CAD was rebuilt in November 2026 from a full teardown of a production car. Each part is drawn from its source: the production print files for the printed parts, the makers' models and datasheets for the bought parts, and caliper readings and photos of the real car for the rest. Every picture here is rendered from this CAD.
 
 | | |
 | --- | --- |
@@ -24,8 +24,8 @@ What the model has:
 - **Suspension:** all four corners as on the real car. The arms swing on hinge pins and end in ball studs that hold one knuckle per corner. The wheels turn on bearings in the knuckles. The shocks and their springs sit on the front and rear towers.
 - **Steering:** the linkage from the servo through the cranks and turnbuckles to both front knuckles. At full lock the inner front wheel turns 30 degrees.
 - **Drivetrain:** the OSRBOT drive motor, a 14 tooth pinion on a 48 tooth spur gear (module 0.8), the front and rear differentials, and the drive shafts to the wheels.
-- **Electronics:** the Jetson computer (Seeed reComputer J4012 with a Jetson Orin NX), the Richbeam LakiBeam 1 LiDAR, the OSCORE hub board, the ESC, the steering servo and the power switch as their makers' models, in color, with the leads between them on their plugs.
-- **Fasteners:** the screws at their measured lengths and types.
+- **Electronics:** the Jetson computer (Seeed reComputer J4012 with a Jetson Orin NX), the Richbeam LakiBeam 1 LiDAR, the OSCORE hub board and the power switch as their makers' models, and the ESC and the steering servo drawn to the real car's, all in color, with the leads between them on their plugs.
+- **Fasteners:** the screws by size, length and type, from the production design and the teardown's caliper readings.
 
 Two parts are not exact. The rear end cover over the rear gearbox is drawn from photos, so it is in the full car but not in the printed parts. The battery is a block the size of the pack, not a model of a particular pack.
 
@@ -44,7 +44,7 @@ If you already cloned without LFS, run `git lfs pull` inside the repo to fetch t
 
 The files are split into folders. `full-vehicle` is the complete car. `3d-printed-parts` is the subset you fabricate yourself. `oscore-board` is the custom electronics, the OSCORE power and control board. `datasheets` holds the manufacturers' datasheets for the parts the car is built from. `images` holds the pictures on this page. Every file name starts with `neoracer-` so it still tells you what it is after you download it on its own.
 
-The CAD files share one frame: millimeters, y up, the car facing -z, x to its right.
+The files in `full-vehicle` and `3d-printed-parts` share one frame: millimeters, y up, the car facing -z, x to its right.
 
 ### full-vehicle/ (the whole NeoRacer)
 
