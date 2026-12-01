@@ -18,14 +18,10 @@ All pictures are renders of the CAD in this repo.
 
 ## The model
 
-We rebuilt the CAD in November 2026 from a teardown of a production car.
-
 - **Printed parts:** the 9 production parts, revision RevA (June 2026).
 - **Suspension, steering and drivetrain:** modeled from the real car.
 - **Electronics:** Jetson (Seeed reComputer J4012), Richbeam LakiBeam 1 LiDAR, OSCORE board, ESC, servo, power switch and cables.
 - **Screws:** sizes and lengths from the production design and caliper readings.
-
-Two parts are approximate: the rear end cover, drawn from photos, and the battery, a block the size of the pack.
 
 ## Download
 
