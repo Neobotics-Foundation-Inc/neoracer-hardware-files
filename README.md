@@ -20,7 +20,7 @@ All pictures are renders of the CAD in this repo.
 
 - **Printed parts:** the 9 production parts, revision RevA (June 2026).
 - **Suspension, steering and drivetrain:** modeled from the real car.
-- **Electronics:** Jetson (Seeed reComputer J4012), Richbeam LakiBeam 1 LiDAR, OSCORE board, ESC, servo, power switch and cables.
+- **Electronics:** Jetson Orin Nano 8 GB on a Seeed reComputer J401 carrier, Richbeam LakiBeam 1 LiDAR, camera, LED matrix, OSCORE board, ESC, servo, power switch and cables.
 - **Screws:** sizes and lengths from the production design and caliper readings.
 
 ## Download
@@ -63,7 +63,7 @@ Files in `full-vehicle` and `3d-printed-parts` use millimeters, with Y up and th
 | Camera mount | 33-4 | 1 | 49.0 x 24.0 x 56.4 |
 | Camera mount lid | 33-5 | 1 | 49.0 x 21.0 x 7.7 |
 | LiDAR plate | 33-6 | 1 | 76.2 x 56.0 x 8.8 |
-| LED matrix holder | 33--7 | 1 | 60.0 x 34.7 x 29.5 |
+| LED matrix holder | 33-7 | 1 | 60.0 x 34.7 x 29.5 |
 | Side plate (sidepod) | 02-7 | 2 | 4.0 x 185.3 x 32.5 |
 | Hub board bottom shell | 02-8 | 1 | 43.0 x 62.0 x 5.0 |
 
